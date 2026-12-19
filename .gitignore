@@ -25,3 +25,19 @@ output/
 *.sqlite
 *.log
 ~$*
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Теки data/ і results/ лишаються в репозиторії порожніми (.gitkeep),
+# самі дані та книги в Git не входять
+!Enamine cell-painting/data/
+Enamine cell-painting/data/*
+!Enamine cell-painting/data/*/
+Enamine cell-painting/data/*/*
+!**/.gitkeep
+
+# Excel-книги Cell Painting ідуть у репозиторій (карти планшетів і готові таблиці)
+!Enamine cell-painting/data/*/*.xlsx
+!Enamine cell-painting/results/*.xlsx
